@@ -1,0 +1,50 @@
+[
+  {
+    "doc_id": "kb-01",
+    "title": "Handling HTTP 429 Rate Limits in API Clients",
+    "tags": ["api", "reliability", "http"],
+    "content": "When an external API returns HTTP 429 Too Many Requests, clients should inspect the Retry-After header if present and apply exponential backoff with random jitter. Avoid immediate tight retry loops, which can worsen throttling and trigger temporary IP or key bans."
+  },
+  {
+    "doc_id": "kb-02",
+    "title": "Preventing Double Charges with Idempotency Keys",
+    "tags": ["payments", "backend", "distributed-systems"],
+    "content": "Network timeouts during payment processing do not guarantee that a charge failed. Clients should send a unique Idempotency-Key header per checkout operation. The backend stores the key with the transaction outcome so retried requests return the original result instead of billing twice."
+  },
+  {
+    "doc_id": "kb-03",
+    "title": "Diagnosing Container Exit Code 137 on Linux",
+    "tags": ["linux", "docker", "incident-response"],
+    "content": "Container exit code 137 corresponds to 128 + 9 (SIGKILL) and usually indicates that the Linux OOM killer terminated the process for exceeding its memory limit. Check dmesg, container memory limits, and heap allocation trends before raising limits or fixing memory leaks."
+  },
+  {
+    "doc_id": "kb-04",
+    "title": "Managing Secrets Safely in Google Colab",
+    "tags": ["colab", "security", "secrets"],
+    "content": "Never hardcode API keys or tokens in Jupyter or Google Colab cells. Use Google Colab Secrets (google.colab.userdata.get) or environment variables, add .env files to .gitignore, and clear outputs if sensitive strings might appear in stdout."
+  },
+  {
+    "doc_id": "kb-05",
+    "title": "Measuring Inter-Rater Agreement with Cohen's Kappa",
+    "tags": ["ai-evaluation", "metrics", "annotation"],
+    "content": "Raw percent agreement between two human annotators can be misleading when class distributions are imbalanced. Cohen's Kappa adjusts for agreement occurring by chance. Values above 0.60 indicate substantial agreement, while low scores signal ambiguous evaluation rubrics."
+  },
+  {
+    "doc_id": "kb-06",
+    "title": "AWS Security Groups vs Network ACLs",
+    "tags": ["aws", "networking", "security"],
+    "content": "AWS Security Groups operate at the instance/ENI level, are stateful (return traffic is automatically allowed), and support allow rules only. Network ACLs operate at the subnet level, are stateless (both inbound and outbound rules must be configured), and support both allow and deny rules evaluated in numerical order."
+  },
+  {
+    "doc_id": "kb-07",
+    "title": "Low-Rank Adaptation (LoRA) Basics",
+    "tags": ["fine-tuning", "llm", "peft"],
+    "content": "LoRA freezes the original pretrained weights of a neural network and injects small trainable rank-decomposition matrices into target linear layers such as query and value projections. This reduces trainable parameters to often less than 1% of the base model, cutting GPU memory usage."
+  },
+  {
+    "doc_id": "kb-08",
+    "title": "Evaluating Retrieval Quality in RAG Systems",
+    "tags": ["rag", "evaluation", "search"],
+    "content": "Before tuning LLM prompts in a RAG pipeline, measure retrieval quality separately using metrics like Recall@k and Mean Reciprocal Rank (MRR). If the relevant chunk is missing from the top-k retrieved documents, the generator model is prone to hallucination."
+  }
+]

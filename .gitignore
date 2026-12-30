@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter / Colab checkpoints & local scratch
+.ipynb_checkpoints/
+*.tmp
+.DS_Store
+
+# Secrets & environment files (never commit API keys)
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# Large model caches / temporary outputs
+models/
+checkpoints/
+wandb/
