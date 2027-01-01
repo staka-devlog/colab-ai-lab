@@ -44,3 +44,9 @@ colab-ai-lab/
 2. **Open in Colab** バッジからノートブックを開き、上から順に実行します。
 3. *(任意)* Module 03〜04 で Gemini API を使う場合は、Colab 左メニューの **Secrets（鍵アイコン）** に `GEMINI_API_KEY` を登録します（キー未設定でも OSS モデル／ローカルデータで完走できます）。
 4. 実行が終わったら、[`reports/TEMPLATE_report.md`](./reports/TEMPLATE_report.md) をコピーして実行結果・気づきをまとめ、`reports/` にコミットします（完了後に表の Status を `Completed` へ更新すると進捗が一目で伝わります）。
+
+---
+
+## AI活用および検証方針
+
+現代のAIツールを実務でどこまで使いこなせるかを前向きに検証するため、コード・学習教材・日英ドキュメントの作成には意図的にAIアシスタントを活用しています。一方で、構成設計・Google Colab 上での実行検証・デバッグ・内容レビュー・最終確認は人間が行っており、手動での修正や実機検証から得た所感は [`reports/`](./reports/README.md) に記録しています。

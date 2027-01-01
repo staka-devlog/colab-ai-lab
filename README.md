@@ -51,3 +51,9 @@ colab-ai-lab/
 
 - **Zero hardcoded secrets**: API keys are loaded exclusively via `google.colab.userdata` or environment variables.
 - **Low-cost / free-tier friendly**: All modules run on standard Colab CPU or free T4 GPU without paid external infrastructure.
+
+---
+
+## AI-Assisted Workflow Policy
+
+To explore how effectively modern AI tools can be used in real workflows, I intentionally rely on AI assistants for drafting code, study materials, and bilingual (EN/JA) documentation. However, workflow design, hands-on Colab execution, debugging, critical review, and final verification are performed by a human engineer—with manual edits and observations documented in [`reports/`](./reports/README.md).

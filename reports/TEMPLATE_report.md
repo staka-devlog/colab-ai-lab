@@ -23,7 +23,12 @@ Briefly state what was verified in this run (1–2 sentences).
 - **Issue**: *(e.g., package version conflict / API rate limit / OOM)*
 - **Resolution**: *(what you changed and why)*
 
-## 4. Engineering Takeaways
+## 4. Human Review & Manual Edits
+
+- **Verified by hand**: *(what you checked directly in Colab outputs or data)*
+- **Manual changes / critiques of AI-drafted code or docs**: *(e.g., tightened a validation rule, fixed an edge case, questioned a rubric score)*
+
+## 5. Engineering Takeaways
 
 - Key insight #1 (e.g., what matters when evaluating real production data or LLM outputs)
 - Key insight #2
