@@ -14,6 +14,7 @@ Google Colab 上で **AI評価（Evaluation）・データ品質チェック・L
 colab-ai-lab/
 ├── README.md                 # 英語版概要（デフォルト）
 ├── README.ja.md              # 日本語版概要（このファイル）
+├── CONTRIBUTING.md           # 運用・プライバシー・AIアシスタント向け軽量ガイド
 ├── docs/
 │   ├── en/                   # 英語版の学習ガイド（技術英語のインプット用）
 │   └── ja/                   # 日本語版の学習ガイド＋重要英語フレーズ集

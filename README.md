@@ -14,6 +14,7 @@ Designed to run reliably within free / low-cost Google Colab environments (T4 GP
 colab-ai-lab/
 ├── README.md                 # English overview (this file)
 ├── README.ja.md              # Japanese overview
+├── CONTRIBUTING.md           # Workflow, privacy, and AI-assistant guidelines
 ├── docs/
 │   ├── en/                   # English study guides & workflow notes
 │   └── ja/                   # Japanese study guides & technical glossary
