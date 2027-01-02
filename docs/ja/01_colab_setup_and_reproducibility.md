@@ -31,7 +31,7 @@
 
 ## 実践ステップ
 
-1. [`notebooks/01_colab_setup_and_reproducibility.ipynb`](../../notebooks/01_colab_setup_and_reproducibility.ipynb) を **Open in Colab** から開く。
+1. README の **Open in Colab** バッジ（または直接 URL）から [`notebooks/01_colab_setup_and_reproducibility.ipynb`](../../notebooks/01_colab_setup_and_reproducibility.ipynb) を開く。
 2. まず CPU ランタイムで上から全セル実行し、環境診断JSONの出力を確認する。
 3. 任意で `T4 GPU` に切り替えて再実行し、GPU検出結果の違いを確認する。
 4. Colab Secrets にテスト用ダミー変数（例：`DEMO_FLAG` = `enabled`）を登録し、中身を表示せずに検出できることを確認する。
